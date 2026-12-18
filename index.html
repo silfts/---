@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Учебная верстка по макету Сахара Груп: аренда насосных станций для водопонижения и водоотведения."
+    />
+    <title>Сахара Груп — аренда насосных станций</title>
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="css/normalize.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/main.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Перейти к содержимому</a>
+    <header class="header">
+      <div class="container header-inner">
+        <a class="brand" href="#" aria-label="Сахара Груп — главная"
+          ><img
+            src="images/logo-header.svg"
+            width="244"
+            height="68"
+            alt="Сахара Груп"
+        /></a>
+        <button
+          type="button"
+          class="menu-toggle"
+          aria-expanded="false"
+          aria-controls="navigation"
+        >
+          Меню
+        </button>
+        <nav id="navigation" aria-label="Основная навигация">
+          <ul class="nav-list">
+            <li><a href="#about" aria-current="location">О компании</a></li>
+            <li><a href="#advantages">Наши преимущества</a></li>
+            <li><a href="#customers">Заказчики</a></li>
+            <li><a href="#projects">Объекты</a></li>
+            <li><a href="#contacts">Контакты</a></li>
+          </ul>
+        </nav>
+        <a class="header-phone" href="tel:88006001505"
+          >8&nbsp;800&nbsp;600&#8209;15&#8209;05</a
+        >
+      </div>
+    </header>
+    <main id="main" tabindex="-1">
+      <section class="hero">
+        <div class="container hero-inner">
+          <div class="hero-copy">
+            <h1>Аренда<br />специализированных<br />насосных станций</h1>
+            <p>для водопонижения<br />и водоотведения</p>
+            <a class="button" href="#request">Заказать звонок</a>
+          </div>
+          <img
+            class="hero-pump"
+            src="images/pump.webp"
+            width="1024"
+            height="680"
+            alt="Шумозащищённая насосная станция Сахара Груп"
+          />
+        </div>
+      </section>
+      <div class="contact-strip">
+        <div class="container strip-inner">
+          <div>
+            <span class="strip-icon"
+              ><img src="images/icon-mail.svg" width="32" height="32" alt=""
+            /></span>
+            <h2>Связь с нами</h2>
+            <a href="tel:88006001505">8&nbsp;800&nbsp;600&#8209;15&#8209;05</a
+            ><br /><a href="mailto:office@sahara-group.ru"
+              >office@sahara-group.ru</a
+            >
+          </div>
+          <div>
+            <span class="strip-icon"
+              ><img
+                src="images/icon-location.svg"
+                width="32"
+                height="32"
+                alt=""
+            /></span>
+            <h2>Наша локация</h2>
+            <p>
+              Ленинградская область,<br />Новоприозерское ш. 11 км. Трасса А-121
+            </p>
+          </div>
+        </div>
+      </div>
+      <section class="section" id="about">
+        <div class="container">
+          <h2>О компании</h2>
+          <div class="about-layout">
+            <div class="about-copy">
+              <p>
+                Уже более 8 лет специалисты компании Сахара Груп решают задачи
+                любой сложности как в сфере водоотведения при проведении
+                бестраншейного ремонта и строительства наружных сетей
+                водоснабжения, канализации и трубопроводов, так и в сфере
+                водопонижения грунтовых вод и осушения котлованов при
+                строительстве зданий и иных сооружений.
+              </p>
+              <p>
+                Мы используем в работе высококачественное оборудование
+                признанного мирового лидера в производстве насосов – голландскую
+                компанию BBA pumps. Наши насосные станции отличаются от
+                конкурентов стабильной работой в любых погодных условиях,
+                максимальной эффективностью при минимальном расходе топлива, а
+                также низким уровнем шума (менее 48 дБ), что позволяет
+                использовать их в городских условиях
+              </p>
+            </div>
+            <picture class="about-image"
+              ><source
+                media="(max-width: 47.99rem)"
+                srcset="images/about-small.webp" />
+              <img
+                src="images/about.webp"
+                alt="Насосная станция на строительном объекте"
+                width="2000"
+                height="939"
+                loading="lazy"
+            /></picture>
+          </div>
+          <ul class="stats">
+            <li>
+              <strong
+                ><img
+                  src="images/stat-projects.svg"
+                  width="180"
+                  height="107"
+                  alt="20+" /></strong
+              ><span>Успешно реализованных<br />проектов</span>
+            </li>
+            <li>
+              <strong
+                ><img
+                  src="images/stat-pumps.svg"
+                  width="180"
+                  height="107"
+                  alt="25+" /></strong
+              ><span>Насосных установок<br />различной мощности</span>
+            </li>
+            <li>
+              <strong
+                ><img
+                  src="images/stat-years.svg"
+                  width="120"
+                  height="107"
+                  alt="8+" /></strong
+              ><span>Лет на рынке<br />водопонижения</span>
+            </li>
+          </ul>
+        </div>
+      </section>
+      <section class="section equipment" id="equipment">
+        <div class="container">
+          <h2 class="center">Наше оборудование</h2>
+          <div
+            class="model-list"
+            role="group"
+            aria-label="Модель насосной станции"
+          >
+            <button type="button" aria-pressed="true" data-model="BA100K D193">
+              BA100K D193</button
+            ><button
+              type="button"
+              aria-pressed="false"
+              data-model="BA150E D285"
+            >
+              BA150E D285</button
+            ><button
+              type="button"
+              aria-pressed="false"
+              data-model="BA180E D328"
+            >
+              BA180E D328</button
+            ><button
+              type="button"
+              aria-pressed="false"
+              data-model="BA300E D328"
+            >
+              BA300E D328</button
+            ><button type="button" aria-pressed="false" data-model="PT150 D155">
+              PT150 D155
+            </button>
+          </div>
+          <div class="equipment-layout">
+            <div>
+              <h3 id="model-title">BA100K D193</h3>
+              <div id="model-description">
+                <p>
+                  Насосный агрегат ВА100К D193 с максимальной
+                  производительностью 190 м³/ч и способностью перекачивать
+                  твердые включения диаметром до 82 мм является самой популярной
+                  моделью серии BA.
+                </p>
+                <p>
+                  Данный насос имеет компактный корпус и низкий уровень шума,
+                  благодаря чему его можно использовать даже в густонаселенных
+                  районах крупных городов.
+                </p>
+              </div>
+            </div>
+            <img
+              src="images/pump-blue.webp"
+              alt="Насосный агрегат BA100K D193"
+              width="1024"
+              height="768"
+              loading="lazy"
+              id="model-image"
+            />
+          </div>
+        </div>
+      </section>
+      <section class="section advantages" id="advantages">
+        <div class="container">
+          <h2 class="center">Наши преимущества</h2>
+          <div class="advantages-list">
+            <article>
+              <img
+                class="feature-icon"
+                src="images/advantage-1.svg"
+                width="178"
+                height="90"
+                alt=""
+              />
+              <h3>Работаем<br />по всей России</h3>
+              <p>
+                Мы готовы произвести работы в любой точке России в максимально
+                сжатые сроки. Мы ценим время заказчика и организуем доставку на
+                объект самостоятельно вне зависимости от количества
+                оборудования.
+              </p>
+            </article>
+            <article>
+              <img
+                class="feature-icon"
+                src="images/advantage-2.svg"
+                width="178"
+                height="90"
+                alt=""
+              />
+              <h3>Лучшее в классе<br />оборудование</h3>
+              <p>
+                Мы используем только насосы BBA pumps при проведении работ. Все
+                наши установки выпущены не позже 2017 года, в идеальном
+                техническом состоянии.
+              </p>
+            </article>
+            <article>
+              <img
+                class="feature-icon"
+                src="images/advantage-3.svg"
+                width="178"
+                height="90"
+                alt=""
+              />
+              <h3>Бесплатный выезд<br />и консультация</h3>
+              <p>
+                Бесплатный выезд и консультации в любой точке России, постоянная
+                поддержка и полное сопровождение работ на каждом этапе
+                оказываемых услуг.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section class="section" id="customers">
+        <div class="container">
+          <h2 class="center">Заказчики</h2>
+          <ul class="customers">
+            <li>
+              <img
+                src="images/aarsleff.webp"
+                width="768"
+                height="413"
+                alt="Aarsleff"
+                loading="lazy"
+              />
+            </li>
+            <li>
+              <img
+                src="images/megameid.webp"
+                width="1147"
+                height="252"
+                alt="Мегамейд"
+                loading="lazy"
+              />
+            </li>
+            <li>
+              <img
+                src="images/tehnomet.webp"
+                width="240"
+                height="162"
+                alt="Техномет"
+                loading="lazy"
+              />
+            </li>
+          </ul>
+        </div>
+      </section>
+      <section class="section request" id="request">
+        <div class="container">
+          <h2 class="center">
+            Закажите консультацию, расчет стоимости работ или выезд специалиста
+            на объект
+          </h2>
+          <form class="request-form demo-form">
+            <p class="form-notice">
+              Учебный сайт: данные не отправляются. Для реального обращения
+              используйте телефон или почту.
+            </p>
+            <label for="request-name">Ваше имя</label
+            ><input
+              type="text"
+              id="request-name"
+              name="name"
+              autocomplete="name"
+            /><label for="request-company">Название компании</label
+            ><input
+              type="text"
+              id="request-company"
+              name="company"
+              autocomplete="organization"
+            /><label for="request-phone"
+              >Телефон <span aria-hidden="true">*</span
+              ><span class="sr-only"> (обязательно)</span></label
+            ><input
+              id="request-phone"
+              name="phone"
+              type="tel"
+              autocomplete="tel"
+              required
+            /><label class="consent"
+              ><input type="checkbox" required />
+              <span
+                >Я даю согласие на обработку персональной информации в
+                соответствии с
+                <a href="privacy.html">политикой конфиденциальности</a></span
+              ></label
+            ><button class="button" type="submit" disabled>
+              Отправить запрос
+            </button>
+            <p class="form-status" role="status"></p>
+          </form>
+        </div>
+      </section>
+      <section class="section" id="projects">
+        <div class="container">
+          <h2 class="center">Наши объекты</h2>
+          <div class="projects-map">
+            <img
+              src="images/projects-map.svg"
+              width="1182"
+              height="610"
+              alt="Объекты компании на карте: Санкт-Петербург, Москва, Казань, Краснодар, Екатеринбург и Тюмень"
+              loading="lazy"
+            />
+          </div>
+        </div>
+      </section>
+      <section class="section contacts" id="contacts">
+        <div class="container">
+          <h2 class="center">Контакты</h2>
+          <div class="contact-panel">
+            <div class="contact-sidebar">
+              <div class="contact-details">
+                <img
+                  class="contact-icon"
+                  src="images/contact-mail.svg"
+                  width="32"
+                  height="32"
+                  alt=""
+                />
+                <h3>Связь с нами</h3>
+                <a href="tel:88006001505"
+                  >8&nbsp;800&nbsp;600&#8209;15&#8209;05</a
+                ><br /><a href="mailto:office@sahara-group.ru"
+                  >office@sahara-group.ru</a
+                >
+                <img
+                  class="contact-icon location-icon"
+                  src="images/contact-location.svg"
+                  width="32"
+                  height="32"
+                  alt=""
+                />
+                <h3>Наша локация</h3>
+                <p>
+                  Ленинградская область,<br />Новоприозерское ш. 11 км.<br />Трасса
+                  А-121
+                </p>
+              </div>
+              <p class="manager-note">
+                Наши менеджеры обработают вашу заявку и сразу же свяжутся с вами
+                в рабочее время 9:00 — 18:00 МСК.
+              </p>
+            </div>
+            <form class="contact-form demo-form">
+              <h3>
+                Свяжитесь с нами удобным вам способом или оставьте заявку и наши
+                специалисты позвонят вам
+              </h3>
+              <p class="form-notice">Учебная форма: отправка отключена.</p>
+              <div class="form-row">
+                <div>
+                  <label for="contact-name">Ваше имя</label
+                  ><input
+                    type="text"
+                    id="contact-name"
+                    name="name"
+                    autocomplete="name"
+                  />
+                </div>
+                <div>
+                  <label for="contact-company">Название компании</label
+                  ><input
+                    type="text"
+                    id="contact-company"
+                    name="company"
+                    autocomplete="organization"
+                  />
+                </div>
+              </div>
+              <label for="contact-phone">Телефон (обязательно)</label
+              ><input
+                id="contact-phone"
+                name="phone"
+                type="tel"
+                autocomplete="tel"
+                required
+              /><label class="consent"
+                ><input type="checkbox" required /><span
+                  >Я даю согласие на обработку персональной информации в
+                  соответствии с
+                  <a href="privacy.html">политикой конфиденциальности</a></span
+                ></label
+              ><label for="comment">Комментарий</label
+              ><textarea id="comment" name="comment" rows="3"></textarea
+              ><button class="button" type="submit" disabled>Отправить</button>
+              <p class="form-status" role="status"></p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="container footer-inner">
+        <span>2015 — 2023 г.</span>
+        <a href="#" aria-label="Сахара Груп — главная"
+          ><img
+            class="footer-logo"
+            src="images/logo-footer-gray.svg"
+            width="169"
+            height="48"
+            alt="Сахара Груп"
+        /></a>
+      </div>
+    </footer>
+  </body>
+</html>
